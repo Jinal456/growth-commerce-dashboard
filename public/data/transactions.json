@@ -1,0 +1,199 @@
+{
+  "store": "Growth Commerce",
+  "currency": "USD",
+  "period": "17\u201328 Nov 2026",
+  "transactions": [
+    {
+      "id": "ORD-1048",
+      "date": "2026-11-28",
+      "customer": "Customer 01",
+      "product": "Canvas Tote",
+      "amount": 96,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1047",
+      "date": "2026-11-28",
+      "customer": "Customer 02",
+      "product": "Travel Flask",
+      "amount": 82,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1046",
+      "date": "2026-11-27",
+      "customer": "Customer 03",
+      "product": "Desk Organizer",
+      "amount": 24,
+      "status": "Pending"
+    },
+    {
+      "id": "ORD-1045",
+      "date": "2026-11-27",
+      "customer": "Customer 04",
+      "product": "Cotton Throw",
+      "amount": 82,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1044",
+      "date": "2026-11-26",
+      "customer": "Customer 05",
+      "product": "Ceramic Mug",
+      "amount": 96,
+      "status": "Refunded"
+    },
+    {
+      "id": "ORD-1043",
+      "date": "2026-11-26",
+      "customer": "Customer 06",
+      "product": "Notebook Set",
+      "amount": 96,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1042",
+      "date": "2026-11-25",
+      "customer": "Customer 07",
+      "product": "Canvas Tote",
+      "amount": 96,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1041",
+      "date": "2026-11-25",
+      "customer": "Customer 08",
+      "product": "Travel Flask",
+      "amount": 82,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1040",
+      "date": "2026-11-24",
+      "customer": "Customer 09",
+      "product": "Desk Organizer",
+      "amount": 24,
+      "status": "Pending"
+    },
+    {
+      "id": "ORD-1039",
+      "date": "2026-11-24",
+      "customer": "Customer 10",
+      "product": "Cotton Throw",
+      "amount": 96,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1038",
+      "date": "2026-11-23",
+      "customer": "Customer 11",
+      "product": "Ceramic Mug",
+      "amount": 49,
+      "status": "Refunded"
+    },
+    {
+      "id": "ORD-1037",
+      "date": "2026-11-23",
+      "customer": "Customer 12",
+      "product": "Notebook Set",
+      "amount": 65,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1036",
+      "date": "2026-11-22",
+      "customer": "Customer 13",
+      "product": "Canvas Tote",
+      "amount": 82,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1035",
+      "date": "2026-11-22",
+      "customer": "Customer 14",
+      "product": "Travel Flask",
+      "amount": 24,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1034",
+      "date": "2026-11-21",
+      "customer": "Customer 15",
+      "product": "Desk Organizer",
+      "amount": 96,
+      "status": "Pending"
+    },
+    {
+      "id": "ORD-1033",
+      "date": "2026-11-21",
+      "customer": "Customer 16",
+      "product": "Cotton Throw",
+      "amount": 65,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1032",
+      "date": "2026-11-20",
+      "customer": "Customer 17",
+      "product": "Ceramic Mug",
+      "amount": 82,
+      "status": "Refunded"
+    },
+    {
+      "id": "ORD-1031",
+      "date": "2026-11-20",
+      "customer": "Customer 18",
+      "product": "Notebook Set",
+      "amount": 49,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1030",
+      "date": "2026-11-19",
+      "customer": "Customer 19",
+      "product": "Canvas Tote",
+      "amount": 65,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1029",
+      "date": "2026-11-19",
+      "customer": "Customer 20",
+      "product": "Travel Flask",
+      "amount": 96,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1028",
+      "date": "2026-11-18",
+      "customer": "Customer 21",
+      "product": "Desk Organizer",
+      "amount": 65,
+      "status": "Pending"
+    },
+    {
+      "id": "ORD-1027",
+      "date": "2026-11-18",
+      "customer": "Customer 22",
+      "product": "Cotton Throw",
+      "amount": 65,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1026",
+      "date": "2026-11-17",
+      "customer": "Customer 23",
+      "product": "Ceramic Mug",
+      "amount": 38,
+      "status": "Refunded"
+    },
+    {
+      "id": "ORD-1025",
+      "date": "2026-11-17",
+      "customer": "Customer 24",
+      "product": "Notebook Set",
+      "amount": 24,
+      "status": "Paid"
+    }
+  ]
+}

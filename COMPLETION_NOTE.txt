@@ -1,0 +1,54 @@
+COMPLETION NOTE — GROWTH COMMERCE DASHBOARD
+
+Job ID: 1S8e1o2e284Ah70FxeUY
+Assignment: Develop Responsive Dashboard UI Panel Layout — Growth Ecommerce Store Global
+GitHub Repository URL: Pending (repository creation and push not yet performed)
+Live Deployment URL: Pending (external static hosting deployment not yet performed)
+
+1. PROJECT SUMMARY
+Built the responsive single-page Growth Commerce ecommerce admin dashboard in React 18 and Vite 5 using the supplied design references, palette (#163D37 sidebar, #146C5D accent, #F3F6F5 background, #FFFFFF cards/panels, #172D35 primary text, #526A70 secondary text), original logo.svg, and mock transaction dataset (public/data/transactions.json).
+
+2. IMPLEMENTED COMPONENTS & FILES
+- src/App.jsx & src/App.module.css: Root shell layout, single base-aware fetch for public/data/transactions.json with AbortController, loading/error/retry state, and mobile navigation state.
+- src/components/Sidebar.jsx & Sidebar.module.css: 232px desktop sidebar with logo.svg, "Growth Commerce" branding, "Overview" and "Transactions" anchor links, "Admin workspace" footer, and mobile collapsible menu (<768px) with focus management and Escape-to-close support.
+- src/components/Header.jsx & Header.module.css: "Sales overview" heading, "17–28 Nov 2026" period subtitle, and mobile top bar with keyboard-operable hamburger menu button.
+- src/components/MainContent.jsx & MainContent.module.css: Summary overview section, loading/error banners with Retry button, and transactions panel container.
+- src/components/SummaryCard.jsx & SummaryCard.module.css: Reusable KPI card accepting title, value, and icon props.
+- src/components/SummaryIcon.jsx: Decorative aria-hidden SVG icons for the four summary metrics.
+- src/components/TransactionTable.jsx & TransactionTable.module.css: 6-column table sorted by date descending, USD formatting, distinct status badges (Paid, Pending, Refunded), status filter dropdown, displayed row count, empty state, and horizontally scrollable mobile table wrapper.
+- src/utils/formatters.js: Shared USD currency formatter (2 decimal places).
+- src/index.css & src/assets/logo.svg: CSS custom properties, base typography/reset, and supplied brand logo.
+
+3. FUNCTIONAL FEATURES
+- Loads all 24 transactions once from public/data/transactions.json without modifying the supplied JSON.
+- Reconciles full-dataset summary metrics: Paid revenue = $1,165.00, Total orders = 24, Pending orders = 4, Refunded orders = 4.
+- Filters the transactions table immediately for All (24), Paid (16), Pending (4), and Refunded (4) while keeping summary cards unchanged.
+- Displays live displayed-row count and a clear empty state when no records match.
+- Handles loading states, HTTP/fetch failures, and Retry recovery cleanly.
+
+4. QA TEST RESULTS (T01–T11)
+Tested against the production build (npm run build, 40 modules, built in 1.34s) served locally via vite preview (http://localhost:4173/) in Chromium, and a temporary local static test server (http://127.0.0.1:4174/) for T10.
+
+- T01 (Load dashboard): PASS — 24 rows (ORD-1048 to ORD-1025) loaded from /data/transactions.json (HTTP 200) with 0 console or network errors.
+- T02 (Summary cards): PASS — Paid revenue = $1,165.00, Total orders = 24, Pending orders = 4, Refunded orders = 4.
+- T03 (Filter Paid): PASS — 16 Paid rows displayed; count "Showing 16 of 24 transactions (Paid)"; summary cards unchanged.
+- T04 (Filter Pending & Refunded): PASS — Pending = 4 rows; Refunded = 4 rows; summary cards unchanged.
+- T05 (Reset All): PASS — All 24 rows restored; count "Showing 24 of 24 transactions".
+- T06 (360px and 390px viewports): PASS — Zero page-level horizontal overflow; mobile menu toggle, full-width status filter, and 6-column scrollable table usable.
+- T07 (768px and 1024px viewports): PASS — Zero horizontal overflow; 2x2 cards at 768px and 4-col cards at 1024px with readable table and 16px card inner padding.
+- T08 (1440px viewport): PASS — 232px sidebar, header, 4-col cards, and 6-column table aligned with zero overflow.
+- T09 (Keyboard navigation): PASS — Visible focus indicators across nav links, status filter, and table region; mobile menu opens via Enter/Space, focuses Overview, Tabs through Transactions and Close button, and closes on Escape returning focus to toggle button.
+- T10 (Loading/error handling): PASS — Verified on temporary local test server (dist/): HTTP 500 displayed role="alert" error banner and Retry button; clicking Retry during a 900ms delay displayed role="status" loading indicators and "—" card placeholders before recovering all 24 rows.
+- T11 (Production build & deployment): PARTIAL — Local production build (npm run build) and local preview (vite preview) passed all data loading and filter checks; external hosting deployment has not been performed yet.
+
+5. RESPONSIVE VIEWPORT TESTING RESULTS
+Measured html/body widths vs viewport width in Chromium (0 horizontal overflow on all widths):
+- 360x780: 344.8px (0 overflow; 2x2 cards, mobile top bar & drawer, scrollable 6-col table)
+- 390x844: 375.2px (0 overflow; 2x2 cards, mobile top bar & drawer, scrollable 6-col table)
+- 768x1024: 752.8px (0 overflow; 232px sidebar, 2x2 cards, scrollable 6-col table)
+- 1024x768: 1008.8px (0 overflow; 232px sidebar, 4-col cards, full 6-col table)
+- 1440x900: 1424.8px (0 overflow; 232px sidebar, 4-col cards, full 6-col table)
+
+6. KNOWN LIMITATIONS & PENDING ITEMS
+- Second browser testing: Automated verification was performed in Chromium only; standalone secondary browsers (Edge/Firefox/Chrome) were not present on PATH for local automated testing.
+- External deployment & repository hosting: GitHub repository creation/push, live static hosting deployment, and final live-URL verification remain pending.
